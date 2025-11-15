@@ -1,0 +1,29 @@
+========================================
+     OVERALL ANALYTICS REPORT
+========================================
+User: Pratyum Jangid
+Generated: 2025-11-14 12:13:49
+========================================
+
+--- SUMMARY STATISTICS ---
+Total Accounts: 1
+Total Followers: 10
+Total Content: 1
+Average Engagement Rate: 1000.00%
+
+--- PLATFORM DETAILS ---
+
+Platform: YouTube
+Username: QWERTY
+Followers: 10
+Following: 0
+Total Posts: 1
+Engagement Rate: 1000.00%
+Content Pieces: 1
+Total Views: 1000
+Total Likes: 300
+-----------------------------------
+
+========================================
+          END OF REPORT
+========================================
